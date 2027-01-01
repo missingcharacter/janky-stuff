@@ -1,7 +1,7 @@
 # Azure Automation scripts
 
 **Note:** You can find more
-[here](https://github.com/azureautomation/runbooks/tree/master/Utility/Python)
+[github repo](https://github.com/azureautomation/runbooks/tree/master/Utility/Python)
 
 ## Related docs
 
